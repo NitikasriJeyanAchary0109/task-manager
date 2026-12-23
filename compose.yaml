@@ -1,0 +1,10 @@
+services:
+    web:
+      build:
+        context: .
+        dockerfile: dockerfile
+      image: task
+      container_name: task-container
+      ports:
+        - "8005:80"
+      restart: unless-stopped
