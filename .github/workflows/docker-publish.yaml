@@ -3,7 +3,7 @@ name: Build and Push Task Manager Image
 on:
   push:
     branches:
-      - master
+      - main
   workflow_dispatch:
 
 jobs:
